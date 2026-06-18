@@ -1,0 +1,44 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tool caches and test artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Build outputs and packaging files
+build/
+dist/
+*.egg-info/
+
+# Project-generated artifacts
+checkpoints/
+*.pth
+*.pt
+*.onnx
+*.pdf
+
+# Local data and datasets
+data/
+dataset/
+
+# Workspace/editor metadata
+.agent/
+.vscode/
+.DS_Store
+Thumbs.db
+
+.h5
